@@ -1,64 +1,103 @@
-Amrutha Varshini
+# Amrutha Varshini Yenugonda
 
-Final Year B.Tech Computer Science and Engineering student at Vellore Institute of Technology with a strong interest in Machine Learning, Computer Vision, Explainable AI, and Image Forensics.
+Final Year B.Tech Computer Science and Engineering Student  
+Vellore Institute of Technology
 
-Experience
+Machine Learning • Computer Vision • Explainable AI • Deep Learning
 
-Machine Learning Research Intern
-IIT Madras – Machine Learning and Theory (MALT) Lab
+---
 
-Research Intern
-DRDO
+## About
 
-Technology Intern
+I am a final-year Computer Science and Engineering student at Vellore Institute of Technology with a strong interest in Machine Learning, Computer Vision, Explainable AI, and Artificial Intelligence.
+
+My experience includes research and industry internships, where I have worked on machine learning models, deep learning pipelines, and computer vision applications. I enjoy building intelligent systems that combine research with practical software engineering to solve real-world problems.
+
+---
+
+## Experience
+
+**Machine Learning Research Intern**  
+Machine Learning and Theory (MALT) Lab, IIT Madras
+
+**Research Intern**  
+Defence Research and Development Organisation (DRDO)
+
+**Technology Intern**  
 Infosys
 
-Technical Skills
+---
 
-Languages
-• Python
-• Java
-• C
-• SQL
+## Technical Skills
 
-Machine Learning
-• PyTorch
-• TensorFlow
-• Scikit-learn
-• OpenCV
-• NumPy
-• Pandas
+### Programming Languages
 
-Tools
-• Git
-• GitHub
-• Jupyter Notebook
-• Google Colab
-• VS Code
+- Python
+- Java
+- C
+- C++
+- SQL
 
-Projects
+### Machine Learning & AI
 
-Deepfake Detection using Explainable AI
-Deep learning framework for deepfake detection with Grad-CAM based visual explanations.
+- PyTorch
+- TensorFlow
+- Scikit-learn
+- OpenCV
+- NumPy
+- Pandas
 
-ExoHabitAI
-Machine learning pipeline for exoplanet habitability prediction using NASA datasets.
+### Developer Tools
 
-CNN Hyperparameter Search
-Automated hyperparameter optimization for convolutional neural networks.
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+- Google Colab
 
-Areas of Interest
+---
 
-• Machine Learning
-• Computer Vision
-• Explainable AI
-• Image Processing
-• Deep Learning
+## Featured Projects
 
-Contact
+### Deepfake Detection using Explainable AI
 
-LinkedIn:
-https://linkedin.com/in/YOUR-LINK
+Developed a deep learning framework for detecting manipulated facial images using explainable computer vision techniques.
 
-Email:
-YOUR_EMAIL
+### ExoHabitAI
+
+Built a machine learning pipeline for predicting exoplanet habitability using NASA datasets.
+
+### CNN Hyperparameter Search
+
+Implemented automated hyperparameter optimization for convolutional neural networks.
+
+### Hybrid Image Forgery Detection
+
+Designed an image forensics system combining classical image processing techniques with deep learning.
+
+---
+
+## Areas of Interest
+
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Explainable AI
+- Image Processing
+- Artificial Intelligence
+
+---
+
+## Education
+
+**Vellore Institute of Technology**
+
+Bachelor of Technology  
+Computer Science and Engineering
+
+---
+
+## Connect
+
+- **LinkedIn:** www.linkedin.com/in/amrutha-varshini-675ab528a
+- **Email:** amruthavarshiniyenugonda9@gmail.com
